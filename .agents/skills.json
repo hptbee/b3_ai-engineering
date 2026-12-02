@@ -1,0 +1,10 @@
+{
+  "entries": [
+    { "path": "skills/architecture" },
+    { "path": "skills/backend" },
+    { "path": "skills/engineering" },
+    { "path": "skills/frontend" },
+    { "path": "skills/threejs" },
+    { "path": "adapters/command-skills" }
+  ]
+}

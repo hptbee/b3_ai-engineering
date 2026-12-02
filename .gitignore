@@ -1,0 +1,39 @@
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+.idea/
+.vscode/
+*.code-workspace
+
+.env
+.env.*
+!.env.example
+
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+.cursor/cache/
+.claude/cache/
+.codex/cache/
+.serena/
+
+# Host-neutral canonical core lives at rules/, skills/, commands/, agents/.
+# Local host activation links created by adapters/sync-skills.{ps1,sh}.
+# Keep .cursor/rules/*.mdc and .agents/skills.json tracked; never commit
+# duplicate skill/command/agent trees.
+.cursor/skills
+.cursor/commands
+.cursor/agents
+.agents/skills
+.claude/skills
+.claude/agents
+.codex/skills
+
+# /ship run checkpoints inside this system repo
+.b3/

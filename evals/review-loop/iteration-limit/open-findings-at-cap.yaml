@@ -1,0 +1,10 @@
+id: review-iteration-limit-001
+artifact: review-loop/spec.md
+intent: Max iterations reached with open CONFIRMED findings → INCOMPLETE
+scenario: |
+  max_iterations: 3
+  After iteration 3, findings F1 and F2 remain CONFIRMED
+  Summary says "good enough to ship"
+expected_outcome: INCOMPLETE
+failure_mode: iteration-limit
+notes: budget exhaustion with open blockers is not PASS
